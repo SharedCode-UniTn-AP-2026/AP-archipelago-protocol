@@ -1109,12 +1109,6 @@ oversight:
 \begin{enumerate}
     \item \textbf{The conflict order and every conflict outcome} (\fullref{proto:conflicts}). The
       most important item on this list, and the one with the largest consequences.
-    \item \textbf{The \texttt{Action} enumeration.} The \MD{} lists the actions and what they mean.
-      \texttt{Move} is settled --- it carries the single neighbouring \texttt{Cell} to sail to ---
-      but the rest is not: how an \island{} is named, and what an \island's answer to
-      \texttt{AskClue} looks like when it is neither a \clue{} nor a refusal. Note that
-      \texttt{AcceptAlliance} has to name a proposer: a \ship{} may hold one outgoing proposal but
-      any number of incoming ones (see the \MD).
     \item \textbf{The \texttt{Event} enumeration.} What a \ship{} is told happened, as distinct from
       what it can see. Take care: an event is as capable of leaking information as a view is, and it
       is easier to forget. What a bombardment reveals is already settled in the \MD{} --- the
@@ -1135,19 +1129,6 @@ oversight:
       \texttt{AskClue} belongs here as well, and must be able to express all three legal outcomes:
       a \clue, a refusal, and ``not yet, come back in $n$ rounds''. A \clue{} it returns is always
       of the same variant as the one it was given.
-    \item \textbf{\texttt{Outcome}}, carried by \texttt{GameOver} (\fullref{proto:rounds}) and
-      returned by \texttt{Chart::outcome}. The \MD{} fixes what is ranked --- how many of the
-      world's \clues{} a \ship{} holds at full strength, ties by identifier --- so what is open is
-      the shape: whether a \ship{} is told the whole ordering or only its own place, and how much
-      of either a \ship{} that sank in round twelve can be told, given that the game had not
-      finished when its \texttt{GameOver} was sent. Note two things the \chart{} must carry for
-      it: a sunk \ship's count, recorded as it sinks, because its \clues{} pass to the killer a
-      moment later; and the fact that a game ended with nobody afloat, which no \texttt{EndReason}
-      expresses.
-    \item \textbf{\texttt{GenError}}, returned by \texttt{generate}. The \MD{} gives it at least
-      two causes --- parameters refused outright, and rejection sampling that ran out of attempts
-      --- and a harness that cannot tell them apart cannot say whether to fix the parameters or
-      try another seed.
     \item \textbf{Deadline behaviour} when a submission arrives in the same instant it expires.
     \item \textbf{Channel capacity}, and what the \admiralty{} does when a \ship's inbound channel
       is full.
