@@ -582,6 +582,9 @@ Moreover, strict conjunction (\texttt{all}) is just a baseline, as a single fals
 \section{Rounds}
 \label{proto:rounds}
 
+The amount of rounds that could be played is given by the \texttt{round_cap} inside \texttt{Params}.
+The first played round is 1, and the last played round will be \texttt{round_cap}, unless the game ends prematurely for any reason.
+
 \subsection{The exchange}
 
 Each round is one exchange with each \ship{} still afloat:
