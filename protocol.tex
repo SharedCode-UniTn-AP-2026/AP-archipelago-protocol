@@ -976,11 +976,11 @@ cell filled, its target sunk). Legality is judged at application time, so \textt
       \ship{} afloat). If a \ship{} leaves an \island{} before completing its wait, its waiting
       progress is reset; mooring there again starts a new wait. Order and traversal are fixed because
       both affect the outcome and must be identical in every implementation;
-    \item in its turn, an \island{} offers its services to every \ship{} moored there, in ascending
-      identifier order. Services such as repairs are automatic: a \ship{} needs nothing beyond
-      mooring to receive them. The \chart{} caps a repair at \texttt{hull\_strength}, drops the
-      history entries it has no record of, and reports \texttt{Repaired} and \texttt{Visitors} only
-      to that \ship{};
+    \item when a \ship{} moors, an \island{} offers its services to it once, right after the
+      \texttt{Moor} action is applied. Services such as repairs are automatic: a \ship{} needs
+      nothing beyond mooring to receive them. The \chart{} caps a repair at
+      \texttt{hull\_strength}, drops the history entries it has no record of, and reports
+      \texttt{Repaired} and \texttt{Visitors} only to that \ship{};
     \item once an \island{} communicates a waiting cost and the \ship{} accepts it, that cost
       remains fixed for the ongoing wait. An \island{} may still assign different waiting costs to
       different \ships{} and change its pricing strategy over time, but only for future requests;
