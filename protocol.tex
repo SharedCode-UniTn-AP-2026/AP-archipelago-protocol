@@ -1357,6 +1357,8 @@ pub enum MoorResponse {
     Refused,
     /// The island rejects the request due to full berth.
     NoBerth,
+    /// The ship is not adjacent to the island
+    NotAdjacent,
 }
 
 /// Marker for the payload carried by [`OptionalServiceResponse::Accepted`].
