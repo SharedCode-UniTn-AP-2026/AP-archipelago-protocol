@@ -1,0 +1,52 @@
+\contentsline {section}{\numberline {1}Shape of the system}{3}{section.1}%
+\contentsline {subsection}{\numberline {1.1}Four message sets}{3}{subsection.1.1}%
+\contentsline {section}{\numberline {2}Geometry}{4}{section.2}%
+\contentsline {subsection}{\numberline {2.1}Coordinates}{4}{subsection.2.1}%
+\contentsline {subsection}{\numberline {2.2}Directions}{4}{subsection.2.2}%
+\contentsline {subsection}{\numberline {2.3}Distance and ranges}{4}{subsection.2.3}%
+\contentsline {subsection}{\numberline {2.4}The map}{5}{subsection.2.4}%
+\contentsline {subsection}{\numberline {2.5}The small types}{5}{subsection.2.5}%
+\contentsline {subsection}{\numberline {2.6}\texttt {Params}}{6}{subsection.2.6}%
+\contentsline {section}{\numberline {3}Line of sight}{7}{section.3}%
+\contentsline {subsection}{\numberline {3.1}The contract}{7}{subsection.3.1}%
+\contentsline {subsection}{\numberline {3.2}Drawing the line}{7}{subsection.3.2}%
+\contentsline {subsection}{\numberline {3.3}Test vectors}{7}{subsection.3.3}%
+\contentsline {section}{\numberline {4}Weather}{9}{section.4}%
+\contentsline {section}{\numberline {5}Starting a game}{10}{section.5}%
+\contentsline {subsection}{\numberline {5.1}There is no handshake}{10}{subsection.5.1}%
+\contentsline {subsection}{\numberline {5.2}\texttt {Welcome}}{10}{subsection.5.2}%
+\contentsline {section}{\numberline {6}\textsc {Clues}\xspace {}}{11}{section.6}%
+\contentsline {subsection}{\numberline {6.1}The type}{11}{subsection.6.1}%
+\contentsline {subsection}{\numberline {6.2}Why it looks like this}{11}{subsection.6.2}%
+\contentsline {subsection}{\numberline {6.3}What a \textsc {Ship}\xspace {} does with them}{12}{subsection.6.3}%
+\contentsline {section}{\numberline {7}Rounds}{13}{section.7}%
+\contentsline {subsection}{\numberline {7.1}The exchange}{13}{subsection.7.1}%
+\contentsline {subsection}{\numberline {7.2}The order of business}{14}{subsection.7.2}%
+\contentsline {subsection}{\numberline {7.3}Two modes, one \textsc {Ship}\xspace }{15}{subsection.7.3}%
+\contentsline {subsection}{\numberline {7.4}Conflicts}{15}{subsection.7.4}%
+\contentsline {section}{\numberline {8}The \textsc {Chart}\xspace 's interface}{17}{section.8}%
+\contentsline {subsection}{\numberline {8.1}Why validate and apply are two functions}{19}{subsection.8.1}%
+\contentsline {subsection}{\numberline {8.2}What the \textsc {Admiralty}\xspace {} may rely on}{19}{subsection.8.2}%
+\contentsline {section}{\numberline {9}Messages between \textsc {Ships}\xspace }{20}{section.9}%
+\contentsline {subsection}{\numberline {9.1}How they travel}{20}{subsection.9.1}%
+\contentsline {subsection}{\numberline {9.2}Why it is relayed and not direct}{20}{subsection.9.2}%
+\contentsline {subsection}{\numberline {9.3}The two rules}{20}{subsection.9.3}%
+\contentsline {subsection}{\numberline {9.4}What this is for}{21}{subsection.9.4}%
+\contentsline {section}{\numberline {10}The \textsc {Cartographer}\xspace }{22}{section.10}%
+\contentsline {subsection}{\numberline {10.1}Watching}{22}{subsection.10.1}%
+\contentsline {subsection}{\numberline {10.2}Controlling}{22}{subsection.10.2}%
+\contentsline {section}{\numberline {11}Errors and hostile input}{23}{section.11}%
+\contentsline {subsection}{\numberline {11.1}Rejections}{23}{subsection.11.1}%
+\contentsline {subsection}{\numberline {11.2}Hostile input}{23}{subsection.11.2}%
+\contentsline {section}{\numberline {12}Logging}{24}{section.12}%
+\contentsline {subsection}{\numberline {12.1}Levels}{24}{subsection.12.1}%
+\contentsline {subsection}{\numberline {12.2}Event fields and targets}{24}{subsection.12.2}%
+\contentsline {subsection}{\numberline {12.3}Round and game summaries}{24}{subsection.12.3}%
+\contentsline {subsection}{\numberline {12.4}Game record}{24}{subsection.12.4}%
+\contentsline {section}{\numberline {13}WG choices}{25}{section.13}%
+\contentsline {subsection}{\numberline {13.1}Channel library}{25}{subsection.13.1}%
+\contentsline {subsection}{\numberline {13.2}Conflict order}{25}{subsection.13.2}%
+\contentsline {subsection}{\numberline {13.3}Deadlines}{25}{subsection.13.3}%
+\contentsline {subsection}{\numberline {13.4}Channel capacity}{25}{subsection.13.4}%
+\contentsline {subsection}{\numberline {13.5}Islands}{25}{subsection.13.5}%
+\contentsline {subsection}{\numberline {13.6}ShipView \& SpectatorView}{27}{subsection.13.6}%

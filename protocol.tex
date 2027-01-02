@@ -907,6 +907,8 @@ pub struct Report {
 
 pub trait Chart: Sized {
     type ValidatedAction: Debug;
+    /// The map type sent to the Ships in `Welcome`.
+    type GameMap: Map + Clone + PartialEq + Send;
 
     fn generate(seed: Seed, params: &Params) -> Result<Self, GenError>;
 
@@ -933,7 +935,7 @@ pub trait Chart: Sized {
     fn is_sunken(&self, ship: ShipId) -> bool;
 
     fn params(&self) -> Params;
-    fn map(&self) -> &impl Map;
+    fn map(&self) -> &Self::GameMap;
     fn weather_seed(&self) -> Seed;
     fn round(&self) -> Round;
 }
