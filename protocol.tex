@@ -716,6 +716,7 @@ pub enum Event {
     /// Only from `BreakAlliance`: an alliance that ends because a Ship sank is not
     /// announced, or everybody would learn of that sinking.
     AllianceBroken { by: ShipId, with: ShipId },
+    AllianceProposed { proposer: ShipId },
     Declared { ship: ShipId, cell: Cell },
 }
 \end{lstlisting}
